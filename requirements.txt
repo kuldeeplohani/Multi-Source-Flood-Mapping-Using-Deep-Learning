@@ -1,0 +1,27 @@
+# Multi-Source Flood Mapping Using Deep Learning
+# Python dependencies used across the seven project notebooks and model modules.
+#
+# Recommended Python: 3.10 or 3.11
+# Install PyTorch separately using the command in the README / setup instructions
+# if you need a specific CUDA build. See the notes below.
+
+# Core deep learning
+torch==2.4.1
+torchvision==0.19.1
+segmentation-models-pytorch==0.4.0
+transformers==4.44.2
+
+# Scientific computing and data handling
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.14.1
+scikit-learn==1.5.2
+
+# Geospatial and raster data
+rasterio==1.4.2
+tifffile==2024.9.20
+
+# Visualization and notebook utilities
+matplotlib==3.9.2
+ipywidgets==8.1.5
+tqdm==4.66.5

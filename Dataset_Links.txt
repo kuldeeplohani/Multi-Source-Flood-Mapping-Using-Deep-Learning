@@ -1,0 +1,9 @@
+Dataset Official Links
+Sen1Floods11 Dataset (Git Repo):https://github.com/cloudtostreet/Sen1Floods11
+Sen2Gf3 Dataset(Original Link):  https://www.scidb.cn/en/s/MbMrqe
+
+Dataset Kaggle Links
+Sen1Floods 11 Dataset(kaggle Link): HandLabeled Dataset =https://www.kaggle.com/datasets/sakshamshukla191/sen1floods11, 
+Separated Sen1Floods11 S1 WeaklyLabeled Dataset(Kaggle Link) = https://www.kaggle.com/datasets/sakshamshukla191/s1-weaklylabeled 
+Separated Sen1Floods11 S2 WeaklyLabeled Dataset(Kaggle Link)=https://www.kaggle.com/datasets/sakshamshukla191/s2-weaklylabeled
+Sen2GF3 Dataset(Kaggle Link): https://www.kaggle.com/datasets/sakshamshukla191/sen2gf3floods
