@@ -166,8 +166,8 @@ For the modular implementations, extract the relevant ZIP archive from `modules/
 - The CSV files contain reported implementation evaluation metrics. They are not raw training histories, checkpoints, or per-image prediction masks.
 - Reproducing the reported results may depend on dataset versions, preprocessing, data splits, random seeds, dependency versions, and hardware configuration.
 
-## Project Team
+## Author
 
-- Mohammed Irfan
-- Saksham Shukla
-- Kuldeep Lohani
+**Kuldeep Lohani**
+
+This project was independently designed, implemented, and documented by Kuldeep Lohani as part of the MCA programme at the National Institute of Technology Patna.
